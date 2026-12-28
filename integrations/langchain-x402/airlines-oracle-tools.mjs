@@ -39,7 +39,8 @@ export async function callAirlinesOracle(tool, input, { paymentSignature } = {})
       note: "Free tier exhausted. Pay $0.005 USDC on Base via x402 and retry with a PAYMENT-SIGNATURE header.",
     };
   }
-  return { status: res.status, ...body, http_status: res.status };
+  // Return the signed result unchanged so its receipt still verifies.
+  return body;
 }
 
 const fareClass = z.enum(["basic_economy", "main_cabin", "business_first"]).optional();
