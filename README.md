@@ -10,17 +10,16 @@ Every result carries an Ed25519-signed receipt (kid `airlines-ed25519-2026-12`).
 This repository is the free MIT integration pack: client configuration for Claude and Cursor, a LangChain / x402 example, curl examples, and a receipt verifier. The hosted server is the product; no API key is required for the free tier.
 
 - Live service: https://airlines.northstarventurestudio.com
-- Apify Store: [northstarventurestudio/airlines-oracle](https://apify.com/northstarventurestudio/airlines-oracle)
 - MCP endpoint (Streamable HTTP): `https://airlines.northstarventurestudio.com/mcp`
 
 ## Tools and pricing
 
-| Tool | Input | Direct API price | Apify price |
-| --- | --- | --- | --- |
-| `check_airline_policy` | `airline` (name or IATA code, e.g. `DL`, `United`), optional fare, baggage and route parameters | 10 free calls/day per IP, then $0.005 USDC | $0.006 |
-| `compare_airline_true_cost` | `flights` (2 to 5), each with `airline`, `base_fare_usd` and optional `fare_class`; optional baggage and route parameters | 10 free calls/day per IP, then $0.005 USDC | $0.006 |
+| Tool | Input | Direct API price |
+| --- | --- | --- |
+| `check_airline_policy` | `airline` (name or IATA code, e.g. `DL`, `United`), optional fare, baggage and route parameters | 10 free calls/day per IP, then $0.005 USDC |
+| `compare_airline_true_cost` | `flights` (2 to 5), each with `airline`, `base_fare_usd` and optional `fare_class`; optional baggage and route parameters | 10 free calls/day per IP, then $0.005 USDC |
 
-The direct free tier is shared across both tools and counted per IP per UTC day (IPv6 bucketed by /64). Paid direct calls settle in USDC on Base via x402 v2. Apify calls are billed per successful event through Apify.
+The direct free tier is shared across both tools and counted per IP per UTC day (IPv6 bucketed by /64). Paid direct calls settle in USDC on Base via x402 v2.
 
 | Parameter | Values |
 | --- | --- |
