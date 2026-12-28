@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "airlines-oracle": {
+      "url": "https://airlines.northstarventurestudio.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+---
+description: Check airline baggage, change and cancellation policies before booking a flight
+alwaysApply: false
+---
+
+# Airline Baggage, Change & Cancellation Policy Checker
+
+Before recommending or booking a flight, call the `airlines-oracle` MCP server (https://airlines.northstarventurestudio.com/mcp):
+
+1. Call `check_airline_policy` with the airline, fare class, baggage and route type. Report baggage fees, change and cancellation rules, warnings, and official sources.
+2. When choosing between flights, call `compare_airline_true_cost` with 2 to 5 candidate flights and report the true-cost ranking.
+3. Do not guess unknown fees. Treat results as informational and keep the Ed25519 receipt when the user wants an auditable record.

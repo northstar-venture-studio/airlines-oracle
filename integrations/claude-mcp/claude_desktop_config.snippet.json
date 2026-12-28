@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "airlines-oracle": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://airlines.northstarventurestudio.com/mcp"
+      ]
+    }
+  }
+}
