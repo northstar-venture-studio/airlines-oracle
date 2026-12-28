@@ -1,5 +1,7 @@
 # Airline Baggage, Change & Cancellation Policy Checker
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-northstar-venture-studio-airlines-oracle-265211f7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-northstar-venture-studio-airlines-oracle-265211f7)
+
 Baggage, change and cancellation policy checks for travel-booking agents, covering 20 major airlines.
 
 - **`check_airline_policy`**: checks one airline and fare class. Returns carry-on and personal-item allowances, first and second checked bag fees, estimated ancillary fees in USD, change and cancellation rules (including the US DOT 24-hour rule), seat-selection gotchas, hidden-fee warnings, a verdict (`LOW_FRICTION`, `HIDDEN_FEES`, or `RESTRICTIVE`), and dated official sources.
